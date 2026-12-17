@@ -1,6 +1,6 @@
 cask "thermalbar" do
-  version "2.0.0"
-  sha256 "e3ba880af7b88ae0a5046e2a24be57e197549545eb62dbcaa8b21e9693972f6b"
+  version "2.1.0"
+  sha256 "35585ab68d40970eab7ad89193b09a3495ae63501c74eaf9c63e48d4a0606cc6"
 
   url "https://github.com/evilork/thermalbar/releases/download/v#{version}/ThermalBar-#{version}.zip"
   name "ThermalBar"
